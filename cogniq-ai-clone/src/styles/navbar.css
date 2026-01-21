@@ -1,0 +1,51 @@
+.navbar {
+  height: 80px;
+  padding: 0 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: white;
+  border-bottom: 1px solid #f1f1f1;
+}
+
+/* Logo only */
+.navbar-left {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-logo {
+  height: 36px;   /* adjust if your logo is taller */
+  width: auto;
+}
+
+/* Center links */
+.navbar-center {
+  display: flex;
+  gap: 32px;
+}
+
+.navbar-center a {
+  text-decoration: none;
+  color: #4b5563;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.navbar-center a.active {
+  color: #6d5dfc;
+  font-weight: 600;
+}
+
+/* Right button */
+.contact-btn {
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  color: white;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+}

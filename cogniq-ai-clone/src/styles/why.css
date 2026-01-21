@@ -1,0 +1,15 @@
+.why {
+  padding: 80px;
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.why-card {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+}

@@ -1,0 +1,92 @@
+.process-section {
+  padding: 120px 80px;
+  background: #ffffff;
+}
+
+/* Header */
+.process-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin-bottom: 50px;
+}
+
+.process-header h2 {
+  font-size: 32px;
+  font-weight: 800;
+  color: #1f2a8a;
+}
+
+.process-underline {
+  width: 40px;
+  height: 4px;
+  background: #4f46e5;
+  border-radius: 4px;
+  margin-top: 12px;
+}
+
+.process-header p {
+  font-size: 16px;
+  color: #6b7280;
+}
+
+/* Grid */
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 26px;
+}
+
+/* Card */
+.process-card {
+  height: 280px;
+  border-radius: 20px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Step number */
+.process-step {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  width: 40px;
+  height: 40px;
+  background: #ffffff;
+  color: #1f2a8a;
+  border-radius: 50%;
+  font-weight: 700;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+}
+
+/* Bottom overlay */
+.process-overlay {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 26px;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(0, 0, 0, 0.75) 100%
+  );
+  color: #ffffff;
+}
+
+.process-overlay h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.process-overlay p {
+  font-size: 14px;
+  color: #e5e7eb;
+  line-height: 1.5;
+}

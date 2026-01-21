@@ -1,0 +1,94 @@
+.about-section {
+  background: #f5f6ff;
+  padding: 120px 80px;
+}
+
+.about-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  max-width: 1200px;
+  margin: auto;
+  position: relative;
+}
+
+/* Vertical gradient bar */
+.about-bar {
+  width: 70px;
+  height: 360px;
+  background: linear-gradient(180deg, #7c3aed, #1e1b4b);
+  border-radius: 0 12px 12px 0;
+}
+
+/* Image */
+.about-image img {
+  width: 420px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.12);
+}
+
+/* Content */
+.about-content {
+  max-width: 520px;
+}
+
+.about-badge {
+  display: inline-block;
+  background: #e0e7ff;
+  color: #4f46e5;
+  font-size: 13px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 20px;
+  margin-bottom: 20px;
+}
+
+.about-content h2 {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 14px;
+  color: #111827;
+}
+
+.about-content h2 span {
+  color: #6d5dfc;
+}
+
+.about-content h3 {
+  font-size: 22px;
+  margin-bottom: 14px;
+  color: #111827;
+}
+
+.about-content p {
+  color: #4b5563;
+  font-size: 16px;
+  line-height: 1.7;
+  margin-bottom: 26px;
+}
+
+.highlight {
+  color: #6d5dfc;
+  font-weight: 600;
+}
+
+/* Button */
+.about-btn {
+  background: linear-gradient(135deg, #4f46e5, #7c3aed);
+  color: white;
+  border: none;
+  padding: 14px 22px;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  cursor: pointer;
+}
+
+.about-btn span {
+  font-size: 16px;
+}

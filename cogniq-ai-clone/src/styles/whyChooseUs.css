@@ -1,0 +1,76 @@
+.why-section {
+  padding: 120px 80px;
+  background: #f6f7ff;
+  display: flex;
+  gap: 80px;
+}
+
+/* Left text */
+.why-left {
+  max-width: 360px;
+}
+
+.why-left h2 {
+  font-size: 32px;
+  font-weight: 800;
+  color: #1f2a8a;
+}
+
+.why-underline {
+  width: 40px;
+  height: 4px;
+  background: #4f46e5;
+  border-radius: 4px;
+  margin: 12px 0 24px;
+}
+
+.why-left p {
+  font-size: 18px;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+/* Right cards grid */
+.why-right {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 26px;
+  flex: 1;
+}
+
+.why-card {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 28px;
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  border: 1px solid #e5e7ff;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.04);
+}
+
+/* Icon box */
+.why-icon {
+  width: 44px;
+  height: 44px;
+  background: #4f46e5;
+  color: white;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.why-card h3 {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1f2a8a;
+  margin-bottom: 6px;
+}
+
+.why-card p {
+  font-size: 15px;
+  color: #6b7280;
+  line-height: 1.6;
+}
